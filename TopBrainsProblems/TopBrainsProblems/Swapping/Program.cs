@@ -1,4 +1,4 @@
-﻿namespace Swap
+﻿namespace Swapping
 {
     internal class Program
     {
@@ -18,7 +18,7 @@
         }
         static void Main(string[] args)
         {
-          
+
             //ref example
             int x = 10;
             int y = 20;
@@ -27,7 +27,7 @@
             Console.WriteLine($"Before: x = {x}, y = {y}");
 
             Swap(ref x, ref y);
-            
+
 
             Console.WriteLine($"After : x = {x}, y = {y}");
 
@@ -48,3 +48,5 @@
         }
     }
 }
+
+

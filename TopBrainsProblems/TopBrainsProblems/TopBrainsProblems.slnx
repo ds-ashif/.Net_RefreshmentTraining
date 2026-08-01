@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="MultiplicationTable/MultiplicationTable.csproj" />
+  <Project Path="Swapping/Swapping.csproj" />
+</Solution>
