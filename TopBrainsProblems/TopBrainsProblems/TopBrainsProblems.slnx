@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="MultiplicationTable/MultiplicationTable.csproj" />
+  <Project Path="StringFormat/StringFormat.csproj" Id="f42df7e4-4f23-467c-b62e-7525e39c3554" />
   <Project Path="Swapping/Swapping.csproj" />
 </Solution>
