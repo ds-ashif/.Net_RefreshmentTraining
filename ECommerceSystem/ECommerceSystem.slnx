@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="MonolithAPI/MonolithAPI.csproj" />
+    <Project Path="WorkflowService/WorkflowService.csproj" />
+  </Folder>
+  <Project Path="MonolithAPI.Tests/MonolithAPI.Tests.csproj" Id="7d25886f-27bf-4870-9621-3e66c92212fd" />
+  <Project Path="WorkflowService.Tests/WorkflowService.Tests.csproj" Id="90760054-fbf9-47d4-be20-6039ce0721d7" />
+</Solution>
