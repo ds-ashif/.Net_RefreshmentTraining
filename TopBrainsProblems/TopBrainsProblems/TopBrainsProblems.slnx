@@ -1,9 +1,20 @@
 <Solution>
   <Project Path="ArithmeticExpressions/ArithmeticExpressions.csproj" Id="6014f275-913c-47f0-89e1-30dcbe3fd92c" />
+  <Project Path="BankTransaction/BankTransaction.csproj" Id="e44eaae7-8f12-4f5f-8c3d-30488d9f90bb" />
   <Project Path="BikeRentals/BikeRentals.csproj" Id="5ecaf232-f4c3-4bb4-bc5b-e430e36452fc" />
+  <Project Path="DisplayHeight/DisplayHeight.csproj" Id="61c254f3-1043-40f2-a6e1-f87aa20d3a93" />
+  <Project Path="DynamicPrice/DynamicPrice.csproj" Id="0afa6e26-45e5-4bfc-97ab-d5bcf8860a28" />
+  <Project Path="FlipKey/FlipKey.csproj" Id="9277b9d2-18eb-499c-adc8-71ac78e3ed69" />
+  <Project Path="InventoyManagementSystem/InventoyManagementSystem.csproj" Id="91ef6426-1e56-479f-b7f0-eff9763f71c2" />
   <Project Path="LargestInt/LargestInt.csproj" Id="f8a7726f-fc49-40e7-abe5-635d641b8f2d" />
+  <Project Path="LibraryManagementSystem/LibraryManagementSystem.csproj" Id="5e31b141-93c4-4e02-a86d-e29f775f6fcb" />
+  <Project Path="LuckyNumber/LuckyNumber.csproj" Id="df8bf3a4-969b-4662-a6e3-60378079d23e" />
   <Project Path="MetroSmartCardSystem/MetroSmartCardSystem.csproj" Id="f90c4a18-41a8-4734-91aa-8d784ebf7c01" />
   <Project Path="MultiplicationTable/MultiplicationTable.csproj" />
+  <Project Path="ParkingFee/ParkingFee.csproj" Id="4e01b6ed-687e-4a70-bc09-600e70f7fd41" />
+  <Project Path="ProductOfArray/ProductOfArray.csproj" Id="02e4f92f-34b5-4a4c-8a00-4ba75b723c89" />
+  <Project Path="StreamBuzz/StreamBuzz.csproj" Id="a16b810f-f0ab-491f-85c7-d0184ab7dc98" />
   <Project Path="StringFormat/StringFormat.csproj" Id="f42df7e4-4f23-467c-b62e-7525e39c3554" />
+  <Project Path="StudentPerformance/StudentPerformance.csproj" Id="30c059a8-ec5e-4f9f-8549-18803ef0c57c" />
   <Project Path="Swapping/Swapping.csproj" />
 </Solution>
