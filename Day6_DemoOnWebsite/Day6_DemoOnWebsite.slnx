@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="DemoWebsite/DemoWebsite.vbproj" Id="cd8e53d2-b177-494b-ae08-1ceef98e43d7" />
+  <Project Path="EmployeeBL/EmployeeBL.csproj" Id="547e8176-345d-4a86-8f90-dcf501b5aa63" />
+  <Project Path="EmployeeDAL/EmployeeDAL.csproj" Id="7654a81f-da29-4a5f-b0fb-8823398e4519" />
+  <Project Path="EmployeeEntities/EmployeeEntities.csproj" Id="04d77963-499f-4fe9-a4d9-c64fde65cdee" />
+  <Project Path="EmployeeException/EmployeeException.csproj" Id="151f8984-5dba-48eb-88e4-1b4e220e6154" />
+  <Project Path="EmployeeUI/EmployeeUI.csproj" Id="b5feaf12-8723-4594-890e-2a9c4aeba8d4" />
+</Solution>
