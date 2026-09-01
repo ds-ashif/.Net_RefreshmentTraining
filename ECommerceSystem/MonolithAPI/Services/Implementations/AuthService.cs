@@ -23,10 +23,7 @@ namespace MonolithAPI.Services.Implementations
 
         #region Constructor
 
-        public AuthService(
-            IUserRepository userRepository,
-            PasswordHasher passwordHasher,
-            IJwtService jwtService)
+        public AuthService(IUserRepository userRepository, PasswordHasher passwordHasher, IJwtService jwtService)
         {
             _userRepository = userRepository;
             _passwordHasher = passwordHasher;

@@ -68,7 +68,7 @@ builder.Services.AddScoped<IJwtService, JwtService>();
 
 // ── 7. WorkflowService HTTP Client ────────────────────────────────────────────
 // Typed HttpClient for calling WorkflowService.
-// DI manages the HttpClient lifecycle — avoids socket exhaustion from manual instantiation.
+// DI manages the HttpClient lifecycle
 var workflowBaseUrl = builder.Configuration["WorkflowService:BaseUrl"]!;
 builder.Services.AddHttpClient<IWorkflowServiceClient, WorkflowServiceClient>(client =>
 {

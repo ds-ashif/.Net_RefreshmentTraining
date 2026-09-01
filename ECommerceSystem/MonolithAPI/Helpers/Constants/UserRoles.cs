@@ -8,8 +8,8 @@
     /// </summary>
     public static class UserRoles
     {
-        public const string Admin            = "Admin";
-        public const string ProductManager   = "ProductManager";
+        public const string Admin = "Admin";
+        public const string ProductManager = "ProductManager";
         public const string ContentExecutive = "ContentExecutive";
     }
 }
